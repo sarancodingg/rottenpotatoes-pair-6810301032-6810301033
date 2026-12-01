@@ -1,0 +1,10 @@
+Read the intent.md below and write a requirements spec for it as spec.md.
+
+1. List the functional requirements as numbered statements (REQ-1, REQ-2, ...). Each one must be testable.
+2. Write 3 user stories in the Connextra form (As a ..., So that ..., I want ...), each with acceptance criteria.
+3. For the first story, write Gherkin scenarios: one happy path and at least one sad path.
+4. List every assumption you made that is not in the intent, and every area of concern.
+
+Do not write code. Keep to what the intent asks for.
+
+--- intent.md ---

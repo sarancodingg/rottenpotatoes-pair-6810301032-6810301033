@@ -122,3 +122,24 @@ These are the intent's own open questions. This spec does not answer them; it pr
 - **One customer proxy stands behind the whole intent.** No other parent was asked; the requirements may not generalize.
 - **REQ-12 is only provable at the level of this week's classes.** With no user-facing system yet, "no sign-in, no personal data" cannot be shown end to end.
 - **Scope guard.** The intent rules out login and profiles; nothing here should grow into accounts, age profiles or recommendations. The feature stays one pick over one catalog.
+
+
+**3.1: Filter Movies by Rating**
+
+As a **parent choosing a movie for my child**
+
+So that **I can see which movies I might allow my child to watch without opening movies one by one**
+
+I want to **pick one rating and see only movies with that rating**
+
+Happy: **When I select a rating such as PG-13, the system shows every movie rated PG-13 and does not show movies with other ratings.**
+
+**3.2: Show Newest Movies First**
+
+As a **parent browsing the movie catalog**
+
+So that **I can see recent movie releases before older movies**
+
+I want **the full movie list to show the newest movies first, based on the release date.**
+
+Sad path of card 1: **When I select a rating that no movie has, the system shows an empty list and no error message. (Proposed answer to Open Question Q1; pending customer confirmation.)**
