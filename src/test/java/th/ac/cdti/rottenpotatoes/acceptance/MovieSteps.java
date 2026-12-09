@@ -18,7 +18,6 @@ public class MovieSteps {
   private final List<Movie> movies = new ArrayList<>();
   private List<String> shown;
 
-
   @When("I sort movies alphabetically")
   public void sortMoviesAlphabetically() {
     shown = new MovieCatalog(movies).titlesSorted();
@@ -28,7 +27,8 @@ public class MovieSteps {
   public void addMovieToTheCatalog(String title, String label, int year) {
     movies.add(new Movie(title, Rating.fromLabel(label), "", LocalDate.of(year, 1, 1)));
   }
-    @Given("the catalog is empty")
+
+  @Given("the catalog is empty")
   public void theCatalogIsEmpty() {
     movies.clear();
   }
@@ -36,16 +36,14 @@ public class MovieSteps {
   /** Keeps only the titles, because the Then steps compare titles. */
   @When("I filter movies by rating {string}")
   public void filterMoviesByRating(String label) {
-    shown = new MovieCatalog(movies).byRating(Rating.fromLabel(label)).stream()
-    .map(Movie::title)
-    .toList();
+    shown =
+        new MovieCatalog(movies)
+            .byRating(Rating.fromLabel(label)).stream().map(Movie::title).toList();
   }
 
   @When("I sort movies newest first")
   public void sortMoviesNewestFirst() {
-    shown = new MovieCatalog(movies).newestFirst(movies.size()).stream()
-        .map(Movie::title)
-        .toList();
+    shown = new MovieCatalog(movies).newestFirst(movies.size()).stream().map(Movie::title).toList();
   }
 
   @Then("I should see {string}")
@@ -67,12 +65,4 @@ public class MovieSteps {
   public void shouldSeeNoMovies() {
     assertThat(shown).isEmpty();
   }
-
-
-
-
-
-
-
-
 }
