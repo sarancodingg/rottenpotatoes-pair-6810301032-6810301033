@@ -33,12 +33,12 @@ class ReleasePolicyTest {
   void ratedMovieIsAlwaysAllowed() {
 
     assertThat(ReleasePolicy.isAllowed(DAY_BEFORE, Rating.G))
-    .as("rated movie released on %s", DAY_BEFORE)
-    .isTrue();
+        .as("rated movie released on %s", DAY_BEFORE)
+        .isTrue();
 
     assertThat(ReleasePolicy.isAllowed(MPAA_START, Rating.G))
-    .as("rated movie released on %s", MPAA_START)
-    .isTrue();
+        .as("rated movie released on %s", MPAA_START)
+        .isTrue();
   }
 
   @Test
