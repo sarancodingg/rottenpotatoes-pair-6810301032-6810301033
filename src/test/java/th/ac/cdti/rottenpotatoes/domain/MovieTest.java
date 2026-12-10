@@ -60,4 +60,9 @@ class MovieTest {
     Movie b = new Movie("Beauty and the Beast", Rating.G, "", LocalDate.of(1991, 11, 22));
     assertThat(a).isLessThan(b);
   }
+  @Test
+  void nullDescriptionBecomesEmpty() {
+    Movie movie = new Movie("Example", Rating.PG, null, LocalDate.of(2000, 1, 1));
+    assertThat(movie.description()).isEmpty();
+}
 }
